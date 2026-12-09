@@ -7,7 +7,7 @@ packages = ["src/tools", "src/cylon"]
 
 [project]
 name = "ctbl"
-version = "0.1.11"
+version = "0.1.12"
 license = "MIT"
 authors = [
 	{ name = "Cristian Bravo Lillo", email = "cristian.bravo@gmail.com" },
